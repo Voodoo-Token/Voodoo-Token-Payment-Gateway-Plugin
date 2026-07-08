@@ -1,0 +1,106 @@
+.voodoo-vdo-cart-row th,
+.voodoo-vdo-cart-row td {
+    border-top: 1px solid #e4e4e7;
+}
+
+.voodoo-vdo-cart-row .voodoo-vdo-cart-quote {
+    margin: 0;
+}
+
+.voodoo-vdo-checkout-hint {
+    color: #52525b;
+    margin: 0.5rem 0 0.75rem;
+}
+
+.voodoo-vdo-checkout-quote {
+    margin-top: 0.75rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d4d4d8;
+    border-radius: 6px;
+    background: #f9fafb;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.voodoo-vdo-checkout-quote p {
+    margin: 0.25rem 0;
+}
+
+.voodoo-vdo-quote-estimate {
+    font-size: 1rem;
+}
+
+.voodoo-vdo-quote-amount {
+    color: #0f766e;
+    font-weight: 700;
+}
+
+.voodoo-vdo-quote-rate {
+    color: #52525b;
+}
+
+.voodoo-vdo-quote-note {
+    color: #71717a;
+    margin-top: 0.35rem !important;
+}
+
+.voodoo-vdo-quote-updated {
+    color: #71717a;
+    margin-top: 0.35rem !important;
+}
+
+.voodoo-vdo-quote-loading {
+    color: #52525b;
+}
+
+.voodoo-vdo-quote-error {
+    color: #b91c1c;
+}
+
+.voodoo-vdo-quote-spinner {
+    display: inline-block;
+    width: 0.85rem;
+    height: 0.85rem;
+    border: 2px solid #d4d4d8;
+    border-top-color: #0f766e;
+    border-radius: 50%;
+    animation: voodoo-vdo-spin 0.8s linear infinite;
+    vertical-align: middle;
+    margin-right: 0.35rem;
+}
+
+.voodoo-vdo-block-quote {
+    margin-top: 0.5rem;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid #d4d4d8;
+    border-radius: 6px;
+    background: #f9fafb;
+    font-size: 0.9rem;
+}
+
+.voodoo-vdo-block-quote-amount {
+    font-weight: 700;
+    color: #0f766e;
+}
+
+.voodoo-vdo-block-quote-error {
+    color: #b91c1c;
+}
+
+.voodoo-vdo-method-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.voodoo-vdo-method-icon {
+    max-height: 28px;
+    width: auto;
+}
+
+@keyframes voodoo-vdo-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

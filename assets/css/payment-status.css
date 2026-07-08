@@ -1,0 +1,257 @@
+#voodoo-vdo-payment-wrapper {
+    max-width: 560px;
+    margin: 1.5rem auto;
+    padding: 1.75rem;
+    border: 1px solid #d4d4d8;
+    border-radius: 14px;
+    background: #fff;
+    text-align: center;
+}
+
+#voodoo-vdo-payment-wrapper h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.45rem;
+}
+
+.voodoo-vdo-network {
+    color: #52525b;
+    margin: 0 0 1.25rem;
+}
+
+.voodoo-vdo-amount-box {
+    background: #f0fdfa;
+    border: 2px solid #0f766e;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.voodoo-vdo-amount-label {
+    display: block;
+    font-size: 0.95rem;
+    color: #334155;
+    margin-bottom: 0.35rem;
+}
+
+.voodoo-vdo-amount-value {
+    display: block;
+    font-size: 1.65rem;
+    line-height: 1.2;
+    color: #0f766e;
+    word-break: break-word;
+}
+
+.voodoo-vdo-locked-note {
+    display: block;
+    color: #0f766e;
+    margin-top: 0.5rem;
+}
+
+.voodoo-vdo-address-box {
+    background: #f8fafc;
+    border: 2px solid #111827;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.voodoo-vdo-address-heading {
+    margin: 0 0 0.75rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.voodoo-vdo-address {
+    margin: 0 0 0.85rem;
+}
+
+.voodoo-vdo-address code {
+    display: block;
+    word-break: break-all;
+    font-size: 1rem;
+    line-height: 1.45;
+    padding: 0.65rem;
+    background: #fff;
+    border: 1px solid #d4d4d8;
+    border-radius: 8px;
+    color: #111827;
+}
+
+.voodoo-vdo-copy-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+    cursor: pointer;
+}
+
+.voodoo-vdo-copy-btn:hover {
+    background: #0f766e;
+}
+
+.voodoo-vdo-copy-btn.is-copied {
+    background: #16a34a;
+}
+
+.voodoo-vdo-qr {
+    margin: 0.5rem 0 1rem;
+}
+
+.voodoo-vdo-deadline {
+    font-weight: 600;
+    color: #b45309;
+    margin: 0 0 1rem;
+}
+
+.voodoo-vdo-order-meta {
+    color: #71717a;
+    font-size: 0.9rem;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.voodoo-vdo-order-meta p {
+    margin: 0.2rem 0;
+}
+
+#voodoo-vdo-status {
+    margin-top: 1rem;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+#voodoo-vdo-status.voodoo-vdo-unpaid {
+    background: #f4f4f5;
+    border: 1px solid #d4d4d8;
+    color: #3f3f46;
+}
+
+#voodoo-vdo-status.voodoo-vdo-checking {
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    color: #1d4ed8;
+}
+
+#voodoo-vdo-payment-wrapper.voodoo-vdo-payment-complete .voodoo-vdo-amount-box,
+#voodoo-vdo-payment-wrapper.voodoo-vdo-payment-complete .voodoo-vdo-address-box {
+    opacity: 0.72;
+}
+
+.voodoo-vdo-unpaid::after {
+    content: '';
+    margin-left: 8px;
+    width: 1em;
+    height: 1em;
+    border: 3px solid #111;
+    border-bottom-color: #7c3aed;
+    border-radius: 50%;
+    display: inline-block;
+    animation: voodoo-vdo-spin 1s linear infinite;
+    vertical-align: middle;
+}
+
+#voodoo-vdo-status.voodoo-vdo-paid,
+p.voodoo-vdo-paid {
+    background: #dcfce7;
+    border: 2px solid #16a34a;
+    color: #166534;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+#voodoo-vdo-status.voodoo-vdo-paid::before,
+p.voodoo-vdo-paid::before {
+    content: '✓ ';
+    color: #16a34a;
+    font-size: 1.35rem;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+#voodoo-vdo-status.voodoo-vdo-failed,
+p.voodoo-vdo-failed {
+    background: #fef2f2;
+    border: 2px solid #dc2626;
+    color: #991b1b;
+}
+
+.voodoo-vdo-failed::before {
+    content: '✕ ';
+    color: #dc2626;
+}
+
+#voodoo-vdo-status.voodoo-vdo-underpaid,
+p.voodoo-vdo-underpaid {
+    background: #fffbeb;
+    border: 2px solid #d97706;
+    color: #92400e;
+}
+
+.voodoo-vdo-underpaid::before {
+    content: '⚠ ';
+    color: #d97706;
+}
+
+.voodoo-vdo-paid-banner {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: #f0fdf4;
+    border: 2px solid #16a34a;
+    border-radius: 8px;
+    color: #166534;
+    animation: voodoo-vdo-paid-pop 0.45s ease;
+}
+
+.voodoo-vdo-paid-banner strong {
+    display: block;
+    font-size: 1.25rem;
+    margin-bottom: 0.35rem;
+}
+
+.voodoo-vdo-paid-banner p {
+    margin: 0;
+}
+
+.voodoo-vdo-paid-heading {
+    color: #166534 !important;
+}
+
+body.voodoo-vdo-order-paid #voodoo-vdo-payment-wrapper.voodoo-vdo-payment-complete {
+    border-color: #16a34a;
+}
+
+@keyframes voodoo-vdo-paid-pop {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.woocommerce-order-received .voodoo-vdo-paid-box {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: #f0fdf4;
+    border: 2px solid #16a34a;
+    border-radius: 8px;
+}
+
+.woocommerce-order-received .voodoo-vdo-tx-ref {
+    margin: 0.75rem 0 0;
+    word-break: break-all;
+}
+
+@keyframes voodoo-vdo-spin {
+    to { transform: rotate(360deg); }
+}
